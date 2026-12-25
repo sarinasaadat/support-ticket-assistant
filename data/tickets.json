@@ -1,0 +1,17 @@
+[
+    {
+        "id": "TKT-001",
+        "issue": "The user received a password reset email, but the reset link had expired.",
+        "resolution": "Request a new password reset email and use the latest link."
+    },
+    {
+    "id": "TKT-002",
+    "issue": "The user requested a password reset email but could not locate the message. The email appeared to be missing from their inbox.",
+    "resolution": "The user found the password reset email in the spam folder."
+    },
+    {
+        "id": "TKT-003",
+        "issue": "The user's account was locked after multiple failed login attempts.",
+        "resolution": "The support team unlocked the user's account."
+    }
+]

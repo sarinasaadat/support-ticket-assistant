@@ -1,0 +1,34 @@
+[
+    {
+        "query": "The recovery URL stopped working before I could change my password.",
+        "expected_ticket": "TKT-001"
+    },
+    {
+        "query": "The password recovery page says my request is no longer valid.",
+        "expected_ticket": "TKT-001"
+    },
+    {
+        "query": "I requested a recovery message but nothing showed up.",
+        "expected_ticket": "TKT-002"
+    },
+    {
+        "query": "The system sent a recovery message, but I cannot locate it.",
+        "expected_ticket": "TKT-002"
+    },
+    {
+        "query": "Too many incorrect login attempts have blocked my access.",
+        "expected_ticket": "TKT-003"
+    },
+    {
+        "query": "I am unable to sign in because my account has been locked.",
+        "expected_ticket": "TKT-003"
+    },
+    {
+        "query": "How can I delete my account permanently?",
+        "expected_ticket": null
+    },
+    {
+        "query": "My two-factor authentication code is not working.",
+        "expected_ticket": null
+    }
+]

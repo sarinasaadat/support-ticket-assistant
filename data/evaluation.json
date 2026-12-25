@@ -1,0 +1,50 @@
+[
+    {
+        "query": "My password reset link is no longer valid.",
+        "expected_ticket": "TKT-001"
+    },
+    {
+        "query": "The recovery link has expired.",
+        "expected_ticket": "TKT-001"
+    },
+    {
+        "query": "I received the email but the reset link expired.",
+        "expected_ticket": "TKT-001"
+    },
+    {
+        "query": "I never received my password reset email.",
+        "expected_ticket": "TKT-002"
+    },
+    {
+        "query": "I cannot find the recovery email in my inbox.",
+        "expected_ticket": "TKT-002"
+    },
+    {
+        "query": "Where is my password reset email?",
+        "expected_ticket": "TKT-002"
+    },
+    {
+        "query": "My account was locked after several login attempts.",
+        "expected_ticket": "TKT-003"
+    },
+    {
+        "query": "I entered the wrong password too many times and got locked out.",
+        "expected_ticket": "TKT-003"
+    },
+    {
+        "query": "How can I unlock my locked account?",
+        "expected_ticket": "TKT-003"
+    },
+    {
+        "query": "How can I cook pasta?",
+        "expected_ticket": null
+    },
+    {
+        "query": "What is the capital of France?",
+        "expected_ticket": null
+    },
+    {
+        "query": "How can I change my billing address?",
+        "expected_ticket": null
+    }
+]
